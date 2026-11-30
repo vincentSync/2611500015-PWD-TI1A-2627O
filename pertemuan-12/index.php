@@ -26,6 +26,9 @@ while ($baris = mysqli_fetch_assoc($hasil)) {
 var_dump($dataKontak);
 echo "</pre>"; */
 
+// P12: Mengambil dan memvalidasi data formulir.
+$errors = [];
+
 // P9: Memproses data formulir dan menyimpannya ke dalam session.
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
 	$nama = trim((string) ($_POST["nama"] ?? ""));
