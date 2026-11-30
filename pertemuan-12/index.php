@@ -1,4 +1,5 @@
 <?php
+session_start(); # P12
 #dimatikan pada P11
 #session_start();
 require_once("fungsi.php"); # require_once() memastikan berkas tersedia dan tidak dimuat berulang kali.
