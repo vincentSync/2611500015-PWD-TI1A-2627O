@@ -29,7 +29,7 @@ echo "</pre>"; */
 // P12: Mengambil dan memvalidasi data formulir.
 $errors = [];
 
-// P9: Memproses data formulir dan menyimpannya ke dalam session.
+// P12: Memproses data formulir dengan validasi dan penyimpanan ke basis data.
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
 		// Mengambil data teks dari formulir.
 	$nama = is_string($_POST["nama"] ?? null)
@@ -141,6 +141,18 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 		$sqlInsert = "INSERT INTO tbl_kontak_2611500015
 			(nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
 			VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+
+					$stmt = mysqli_prepare($koneksi, $sqlInsert);
+
+		if ($stmt) {
+			// Pengikatan parameter dan eksekusi statement (E.3 dan E.4).
+		} else {
+			$_SESSION["form_errors"] = [
+				"Kueri penyimpanan data gagal disiapkan."
+			];
+			$_SESSION["old_input"] = $oldInput;
+			unset($_SESSION["status_validasi"]);
+		}
 	}
 
 	// Mengarahkan kembali browser ke halaman GET.
