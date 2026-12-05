@@ -115,7 +115,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 	if (count($minatValid) === 0) {
 		$errors[] = "Pilih minimal satu topik yang diminati.";
 	}
-
+	// Menggabungkan pilihan minat menjadi satu teks.
+	$minat = implode(", ", $minatValid);
+	
 	// Menyimpan semua data formulir ke dalam satu larik asosiatif di session.
 	$_SESSION["form_data"] = [
 		"nama"         => $nama,
