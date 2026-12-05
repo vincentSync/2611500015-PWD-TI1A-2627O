@@ -115,20 +115,37 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 	if (count($minatValid) === 0) {
 		$errors[] = "Pilih minimal satu topik yang diminati.";
 	}
-	// Menggabungkan pilihan minat menjadi satu teks.
-	$minat = implode(", ", $minatValid);
 	
-	// Menyimpan semua data formulir ke dalam satu larik asosiatif di session.
-	$_SESSION["form_data"] = [
-		"nama"         => $nama,
-		"email"        => $email,
-		"semester"     => $semesterForm,
-		"tanggal"      => $tanggal,
-		"jenis_pesan"  => $jenisPesan,
-		"minat"        => $minat,
-		"prodi"        => $prodi,
-		"pesan"        => $pesan,
+	// Menyimpan input untuk ditampilkan kembali jika validasi gagal.
+	$oldInput = [
+		"nama"        => $nama,
+		"email"       => $email,
+		"semester"    => $semesterForm,
+		"tanggal"     => $tanggal,
+		"jenis_pesan" => $jenisPesan,
+		"minat"       => $minatValid,
+		"prodi"       => $prodi,
+		"pesan"       => $pesan
 	];
+
+	if (count($errors) > 0) {
+		// Menyimpan pesan kesalahan dan input lama ke session.
+		$_SESSION["form_errors"] = $errors;
+		$_SESSION["old_input"] = $oldInput;
+		unset($_SESSION["status_validasi"]);
+	} else {
+		// Menggabungkan pilihan minat menjadi satu teks.
+		$minat = implode(", ", $minatValid);
+
+		// Menyiapkan kueri INSERT.
+		$sqlInsert = "INSERT INTO tbl_kontak_2611500015
+			(nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
+			VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+	}
+
+	// Mengarahkan kembali browser ke halaman GET.
+	header("Location: index.php#contact");
+	exit;
 
 	// PRG: mengarahkan kembali ke halaman sebelum menghasilkan keluaran HTML.
 	header("Location: index.php#contact");
