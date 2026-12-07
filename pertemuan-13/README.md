@@ -166,3 +166,29 @@ Aplikasi berhasil mengambil record berdasarkan ID dan menampilkan pesan yang ses
 
 **Catatan kendala:**
 Sempat muncul pesan "Kueri pengambilan data gagal disiapkan." karena typo sangat mengetik nama tabel pada kueri. Setelah nama tabel diperbaiki, pengujian berhasil.
+
+## G.1 Penentuan Sumber Nilai Formulir
+
+**Variabel yang digunakan:**
+
+| Variabel           | Fungsi                                                     |
+| ------------------ | ---------------------------------------------------------- |
+| `$modeEdit`        | Menentukan apakah URL memuat parameter `id`                |
+| `$recordDitemukan` | Menentukan apakah record berhasil diperoleh melalui SELECT |
+| `$nilaiForm`       | Menentukan sumber nilai awal formulir                      |
+| `$oldInput`        | Mempertahankan masukan sebelumnya pada formulir tambah     |
+
+**Hasil pemeriksaan kode:**
+
+- Kode pengambilan `$oldInput` dari session: Tetap tersedia
+- Deklarasi `$modeEdit`: Sesuai
+- Deklarasi `$recordDitemukan`: Sesuai
+- Penentuan `$nilaiForm`: Sesuai
+
+**Catatan hasil pemeriksaan:**
+Sumber nilai formulir telah dibedakan antara data record hasil SELECT dan old input.
+
+**Status pemeriksaan:** Sesuai
+
+**Catatan kendala:**
+Tidak ada.
