@@ -74,3 +74,25 @@ Hasil pemeriksaan:
 - Record kontak tersedia: Ya
 
 Catatan: Tidak ada kendala.
+
+## D.3 Pengujian Tautan Edit dan Pengiriman Primary Key
+
+**Hasil pemeriksaan tautan Edit:**
+
+| ID Record | Tautan Edit | Parameter ID pada URL | Hasil  |
+| --------- | ----------- | --------------------- | ------ |
+| 3         | Dipilih     | `id=3`                | Sesuai |
+| 4         | Dipilih     | `id=4`                | Sesuai |
+
+**Contoh URL yang dihasilkan:**
+
+- Record ID 3: `http://localhost/pwd/2627o/ti1a/2611500015-PWD-TI1A-2627O/pertemuan-13/index.php?id=3#contact`
+- Record ID 4: `http://localhost/pwd/2627o/ti1a/2611500015-PWD-TI1A-2627O/pertemuan-13/index.php?id=4#contact`
+
+**Catatan hasil pengujian:**
+Setiap record memiliki tautan Edit. Parameter `id` pada URL sesuai dengan ID record yang dipilih, dan tampilan diarahkan ke bagian formulir Kontak melalui `#contact`.
+
+**Status pengujian:** Berhasil
+
+**Catatan kendala:**
+Tidak ada.
