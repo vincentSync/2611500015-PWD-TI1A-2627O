@@ -250,3 +250,35 @@ Kelima elemen telah menggunakan `$nilaiForm` dan `bersihkan()` sebelum nilai dit
 
 **Catatan kendala:**
 Tidak ada.
+
+## G.4 Pengujian Prefill Radio, Checkbox, dan Select
+
+**Data pilihan pada record yang diuji:**
+
+- ID record: 1
+- Jenis pesan: [saran]
+- Minat: [HTML, CSS]
+- Program studi: [TI]
+
+**Hasil pemeriksaan formulir edit:**
+
+| Elemen               | Data pada record        | Hasil tampilan |
+| -------------------- | ----------------------- | -------------- |
+| Radio jenis pesan    | [Nilai record]          | Sesuai         |
+| Checkbox HTML        | [Dipilih/Tidak dipilih] | Sesuai         |
+| Checkbox CSS         | [Dipilih/Tidak dipilih] | Sesuai         |
+| Select program studi | [Nilai record]          | Sesuai         |
+
+**Pemeriksaan formulir tambah:**
+
+- Radio jenis pesan: Sesuai
+- Checkbox minat: Sesuai
+- Select program studi: Sesuai
+
+**Catatan hasil pengujian:**
+Pilihan yang ditampilkan pada formulir edit sesuai dengan data record, dan mekanisme old input pada formulir tambah tetap berfungsi.
+
+**Status pengujian:** Berhasil
+
+**Catatan kendala:**
+Tidak ada.
