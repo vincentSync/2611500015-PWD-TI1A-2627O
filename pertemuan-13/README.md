@@ -96,3 +96,27 @@ Setiap record memiliki tautan Edit. Parameter `id` pada URL sesuai dengan ID rec
 
 **Catatan kendala:**
 Tidak ada.
+
+## E.4 Pengujian Penerimaan dan Validasi Primary Key melalui GET
+
+**Hasil pengujian:**
+
+| Parameter ID | Kondisi yang Diuji       | Hasil Aktual   |
+| ------------ | ------------------------ | -------------- |
+| `4`          | Bilangan bulat positif   | Lolos validasi |
+| `abc`        | Bukan bilangan bulat     | Ditolak        |
+| `0`          | Di bawah batas minimal 1 | Ditolak        |
+
+**Contoh URL yang diuji:**
+
+- ID valid: `http://localhost/pwd/2627o/ti1a/2611500015-PWD-TI1A-2627O/pertemuan-13/index.php?id=4#contact`
+- ID tidak valid: `http://localhost/pwd/2627o/ti1a/2611500015-PWD-TI1A-2627O/pertemuan-13/index.php?id=abc#contact`
+- ID tidak valid: `http://localhost/pwd/2627o/ti1a/2611500015-PWD-TI1A-2627O/pertemuan-13/index.php?id=0#contact`
+
+**Catatan hasil pengujian:**
+ID valid tidak menghasilkan pesan kesalahan validasi. Nilai `abc` dan `0` menghasilkan pesan `ID data tidak valid.`
+
+**Status pengujian:** Berhasil
+
+**Catatan kendala:**
+Tidak ada.
