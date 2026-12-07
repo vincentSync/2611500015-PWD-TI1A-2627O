@@ -10,7 +10,7 @@
 - Fitur CREATE: Data kontak baru berhasil disimpan
 
 Catatan hasil pemeriksaan:
-Aplikasi P12 dapat dijalankan melalui localhost. Data kontak dari tabel `tbl_kontak_nim` berhasil ditampilkan. Formulir tambah juga dapat digunakan untuk menyimpan data kontak baru.
+Aplikasi P12 dapat dijalankan melalui localhost. Data kontak dari tabel `tbl_kontak_2611500015` berhasil ditampilkan. Formulir tambah juga dapat digunakan untuk menyimpan data kontak baru.
 
 Status pemeriksaan: Berhasil
 
@@ -20,7 +20,7 @@ Tidak ada.
 ## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
 
 **Lokasi direktori proyek:**
-`C:\laragon\www\pwd\<folder-proyekmu>\pertemuan-13\`
+`D:\laragon\www\pwd\2627o\ti1a\2611500015-PWD-TI1A-2627O\pertemuan-13`
 
 **Hasil pemeriksaan struktur direktori:**
 
@@ -30,7 +30,7 @@ Tidak ada.
 - `script.js`: Tersedia
 - `style.css`: Tersedia
 - `README.md`: Tersedia
-- `db_pwd_nim.sql`: Tersedia
+- `db_pwd_2611500015.sql`: Tersedia
 - Direktori `img/` dan berkas `foto-profil.jpg`: Tersedia
 
 **Hasil pemeriksaan layanan:**
@@ -39,7 +39,7 @@ Tidak ada.
 - MySQL: Berjalan
 
 **Alamat aplikasi P13:**
-`http://localhost/pwd/<folder-proyekmu>/pertemuan-13/`
+`http://localhost/pwd/2627o/ti1a/2611500015-PWD-TI1A-2627O/pertemuan-13/`
 
 **Hasil pengujian aplikasi:**
 
@@ -63,8 +63,9 @@ Tidak ada.
 - Atribut primary key: id
 - Tipe data id: INT
 - AUTO_INCREMENT: Ya
-- Jumlah record saat pemeriksaan: [4]
-- Record yang tersedia untuk pengujian: [1, 2, 3 & 4]
+- Jumlah record saat pemeriksaan: 4
+- Record yang tersedia untuk pengujian: 1, 2, 3, 4, & 5
+  Catatan: Setelah pengujian G.4, ditambahkan satu record uji (ID 5) melalui formulir tambah untuk menguji checkbox minat. Berkas SQL akhir memuat 5 record.
 
 Hasil pemeriksaan:
 
@@ -165,7 +166,7 @@ Aplikasi berhasil mengambil record berdasarkan ID dan menampilkan pesan yang ses
 **Status pengujian:** Berhasil
 
 **Catatan kendala:**
-Sempat muncul pesan "Kueri pengambilan data gagal disiapkan." karena typo sangat mengetik nama tabel pada kueri. Setelah nama tabel diperbaiki, pengujian berhasil.
+Sempat muncul pesan "Kueri pengambilan data gagal disiapkan." karena typo saat mengetik nama tabel pada kueri. Setelah nama tabel diperbaiki, pengujian berhasil.
 
 ## G.1 Penentuan Sumber Nilai Formulir
 
@@ -262,12 +263,12 @@ Tidak ada.
 
 **Hasil pemeriksaan formulir edit:**
 
-| Elemen               | Data pada record        | Hasil tampilan |
-| -------------------- | ----------------------- | -------------- |
-| Radio jenis pesan    | [Nilai record]          | Sesuai         |
-| Checkbox HTML        | [Dipilih/Tidak dipilih] | Sesuai         |
-| Checkbox CSS         | [Dipilih/Tidak dipilih] | Sesuai         |
-| Select program studi | [Nilai record]          | Sesuai         |
+| Elemen               | Data pada record | Hasil tampilan |
+| -------------------- | ---------------- | -------------- |
+| Radio jenis pesan    | [Nilai record]   | Sesuai         |
+| Checkbox HTML        | [Dipilih]        | Sesuai         |
+| Checkbox CSS         | [Dipilih]        | Sesuai         |
+| Select program studi | [Nilai record]   | Sesuai         |
 
 **Pemeriksaan formulir tambah:**
 
