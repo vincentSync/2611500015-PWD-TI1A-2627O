@@ -247,3 +247,15 @@ Mode tambah menampilkan tombol Kirim dan Batal, mode edit menampilkan Simpan Per
 
 **Catatan kendala:**
 Tidak ada.
+
+## E.1 Pemeriksaan Metode Permintaan
+
+- Berkas: `index.php`
+- Pemeriksaan: `$_SERVER["REQUEST_METHOD"] === "POST"`
+- Kondisi pemeriksaan: Tetap tersedia
+- Posisi pemeriksaan: Sebelum pemrosesan data formulir.
+
+**Hasil pemeriksaan aktual:**
+Pemeriksaan metode POST sudah ada dan berada sebelum kode pengambilan data formulir.
+
+**Status:** Selesai
