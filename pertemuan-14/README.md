@@ -528,3 +528,19 @@ Tidak ada.
 Saat UPDATE gagal, halaman kembali ke formulir edit record yang sama. Saat berhasil, halaman kembali tanpa parameter id.
 
 **Status:** Selesai
+
+## H.4 Penampilan Flash Message
+
+- Variabel pesan kesalahan: `$errors`
+- Variabel pesan keberhasilan: `$statusValidasi`
+- Tampilan pesan kesalahan: `form-feedback-error`
+- Tampilan pesan keberhasilan: `form-feedback-success`
+- Fungsi penanganan keluaran: `bersihkan()`
+
+**Hasil pemeriksaan aktual:**
+
+- Pesan kesalahan: Tersedia
+- Pesan keberhasilan: Tersedia
+- Posisi pesan: Sebelum formulir
+
+**Status:** Selesai
