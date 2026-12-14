@@ -187,3 +187,17 @@ Saat tombol simpan ditekan, data dikirim ke PHP lewat POST. PHP mengecek dulu ak
 Formulir menggunakan metode POST ke index.php. Pada mode edit, data lama tampil dan pengiriman masih dicegah. Pada mode tambah, tombol Kirim dan Batal tersedia.
 
 **Status pemeriksaan:** Selesai
+
+## D.2 Mengaktifkan Pengiriman Formulir Edit
+
+- Berkas: `index.php`
+- Lokasi perubahan: Elemen pembuka `#contactForm`
+- Metode pengiriman: `POST`
+- Atribut `onsubmit="return false;"`: Sudah dihapus
+
+**Hasil pemeriksaan aktual:**
+Atribut pencegah pengiriman sudah dihapus dari elemen formulir, dan halaman tetap tampil tanpa error.
+
+**Status:** Selesai
+
+**Catatan:** Pengiriman formulir telah diaktifkan. Informasi aksi dan primary key akan ditambahkan pada tahap berikutnya.
