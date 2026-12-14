@@ -151,3 +151,24 @@ Basis data dan tabel kontak tersedia, struktur atribut sesuai dengan P13, `id` m
 
 **Catatan kendala:**
 Tidak ada.
+
+## C. Pemahaman Alur Validasi dan Penyimpanan Perubahan Data
+
+Materi yang telah dipelajari:
+
+1. Alur UPDATE tahap kedua.
+2. Pengiriman data formulir edit menggunakan POST.
+3. Pemeriksaan metode permintaan dan aksi formulir.
+4. Validasi primary key sebelum UPDATE.
+5. Normalisasi dan validasi data masukan.
+6. Penyimpanan perubahan menggunakan MySQLi Prepared Statement.
+7. Pola Post-Redirect-Get (PRG) dan flash message.
+8. Pemertahanan nilai masukan menggunakan session.
+9. Verifikasi perubahan melalui operasi READ.
+
+**Hasil pemahaman:**
+Saat tombol simpan ditekan, data dikirim ke PHP lewat POST. PHP mengecek dulu aksi, ID, dan semua isian. Kalau benar dan datanya ada, perubahan disimpan ke database. Kalau salah, muncul pesan error dan isian tidak hilang. Setelah diproses, halaman dialihkan supaya data tidak terkirim dua kali saat di-refresh.
+
+**Status pembelajaran:** Selesai
+
+**Perubahan kode:** Belum ada. Bagian C berfokus pada pemahaman konsep dan alur pengembangan P14.
