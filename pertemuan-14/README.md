@@ -309,3 +309,21 @@ Blok POST sudah memeriksa aksi formulir lalu primary key sebelum mengambil data,
 
 **Catatan kendala:**
 Tidak ada.
+
+## F.1 Pengambilan Data Masukan Formulir
+
+- Berkas: `index.php`
+- Sumber data: `$_POST`
+- Data teks: nama, email, semester, tanggal, jenis pesan, program studi, dan pesan.
+- Data checkbox: `minat`
+- Pemeriksaan tipe data: `is_string()` dan `is_array()`
+- Pembatasan pilihan checkbox: `HTML` dan `CSS`
+- Penghapusan pilihan ganda: `array_unique()`
+
+**Hasil pemeriksaan aktual:**
+Data formulir diambil dari $\_POST, teks dirapikan dengan trim(), dan pilihan checkbox dibatasi serta tidak ganda.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada.
