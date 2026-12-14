@@ -342,3 +342,24 @@ Data teks sudah dirapikan dengan trim(), pilihan checkbox dibatasi pada HTML dan
 
 **Catatan kendala:**
 Tidak ada.
+
+## F.3 Validasi Data Masukan
+
+Validasi sisi peladen telah disesuaikan untuk memeriksa nama, email, semester,
+tanggal, jenis pesan, minat, program studi, dan pesan.
+
+**Hasil pemeriksaan aktual:**
+
+- Nama: Sesuai
+- Email: Sesuai
+- Semester: Sesuai
+- Tanggal: Sesuai
+- Jenis pesan: Sesuai
+- Minat: Sesuai
+- Program studi: Sesuai
+- Pesan: Sesuai
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada.
