@@ -377,3 +377,19 @@ Larik $oldInput memuat delapan data formulir, dan nama setiap kunci sesuai denga
 
 **Catatan kendala:**
 Tidak ada.
+
+## F.5 Penanganan Kesalahan Validasi
+
+- Pemeriksaan kesalahan: `count($errors) > 0`
+- Session pesan kesalahan: `$_SESSION["form_errors"]`
+- Session nilai masukan: `$_SESSION["old_input"]`
+- Penghapusan pesan keberhasilan sebelumnya: `unset($_SESSION["status_validasi"])`
+- Proses penyimpanan hanya dilanjutkan jika tidak terdapat kesalahan.
+
+**Hasil pemeriksaan aktual:**
+Jika ada kesalahan, pesan dan isian disimpan ke session. Proses UPDATE dan CREATE berada di cabang terpisah dan hanya berjalan saat tidak ada kesalahan.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada.

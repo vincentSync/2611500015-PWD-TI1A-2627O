@@ -204,7 +204,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 		// Menyimpan pesan kesalahan dan input lama ke session.
 		$_SESSION["form_errors"] = $errors;
 		$_SESSION["old_input"] = $oldInput;
-		unset($_SESSION["status_validasi"]);
+				unset($_SESSION["status_validasi"]);
+	} elseif ($aksiForm === "update") {
+		// Proses UPDATE dikembangkan pada bagian G.
 	} else {
 		// Menggabungkan pilihan minat menjadi satu teks.
 		$minat = implode(", ", $minatValid);
