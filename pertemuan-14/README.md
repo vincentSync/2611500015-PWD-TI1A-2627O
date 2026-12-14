@@ -497,3 +497,20 @@ Tidak ada.
 Data dikirim dengan POST, diproses sebelum HTML ditampilkan, lalu dialihkan ke halaman GET dengan header() dan exit.
 
 **Status:** Selesai
+
+## H.2 Penentuan Tujuan Redirect
+
+- Variabel pemeriksaan: `$updateGagal`
+- Kondisi: Aksi `update` dan terdapat pesan kesalahan.
+- Tujuan ketika UPDATE gagal: `index.php?id={id}#contact`
+- Tujuan ketika UPDATE berhasil: `index.php#contact`
+- Fungsi redirect: `header()`
+- Penghentian pemrosesan: `exit`
+
+**Hasil pemeriksaan aktual:**
+Redirect hanya ada satu di akhir blok POST. Jika UPDATE gagal, halaman kembali ke formulir edit dengan ID yang sama.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada.
