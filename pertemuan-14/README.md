@@ -560,3 +560,20 @@ Saat UPDATE gagal, halaman kembali ke formulir edit record yang sama. Saat berha
 
 **Catatan kendala:**
 Tidak ada.
+
+## I.1 Penyimpanan Nilai Masukan ke Session
+
+**Hasil pemeriksaan kode:**
+
+- Validasi gagal: Tersedia
+- Record tidak ditemukan: Tersedia
+- Kueri UPDATE gagal disiapkan: Tersedia
+- Eksekusi UPDATE gagal: Tersedia
+
+**Catatan hasil pemeriksaan:**
+$oldInput disimpan ke session pada semua kondisi gagal yang diperiksa.
+
+**Status pemeriksaan:** Sesuai
+
+**Catatan kendala:**
+Tidak ada.
