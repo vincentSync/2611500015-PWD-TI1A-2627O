@@ -222,3 +222,28 @@ Atribut pencegah pengiriman sudah dihapus dari elemen formulir, dan halaman teta
 
 **Catatan kendala:**
 Tidak ada.
+
+## D.4 Pemisahan Tombol Formulir Tambah dan Edit
+
+**Hasil pemeriksaan formulir tambah:**
+
+- Tombol Kirim: Ditampilkan
+- Tombol Batal: Ditampilkan
+
+**Hasil pemeriksaan formulir edit:**
+
+- Tombol Simpan Perubahan: Ditampilkan
+- Tautan Batal: Ditampilkan
+- Tujuan tautan Batal: Sesuai
+
+**Hasil pemeriksaan record tidak ditemukan:**
+
+- Tombol pengiriman formulir: Tidak ditampilkan
+
+**Catatan hasil pengujian:**
+Mode tambah menampilkan tombol Kirim dan Batal, mode edit menampilkan Simpan Perubahan dan Batal, dan tombol kirim tidak muncul jika record tidak ditemukan.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada.
