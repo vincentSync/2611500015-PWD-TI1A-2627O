@@ -222,7 +222,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 			mysqli_stmt_close($stmtCek);
 		}
-		
+
 		if (!$recordAda) {
 			$_SESSION["form_errors"] = ["Data yang akan diubah tidak ditemukan atau tidak dapat diperiksa."];
 			$_SESSION["old_input"] = $oldInput;
@@ -230,6 +230,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 			$minat = implode(", ", $minatValid);
 
 			$sqlUpdate = "UPDATE tbl_kontak_2611500015 SET nama = ?, email = ?, semester = ?, tanggal = ?, jenis_pesan = ?, minat = ?, prodi = ?, pesan = ? WHERE id = ?";
+			$stmtUpdate = mysqli_prepare($koneksi, $sqlUpdate);
 		}
 	} else {
 		// Menggabungkan pilihan minat menjadi satu teks.

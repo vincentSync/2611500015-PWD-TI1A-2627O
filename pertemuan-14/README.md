@@ -425,3 +425,15 @@ Tidak ada.
 Kueri UPDATE memperbarui delapan kolom sesuai struktur tabel, dengan primary key sebagai kondisi.
 
 **Status:** Selesai
+
+## G.3 Persiapan Kueri UPDATE
+
+- Fungsi: `mysqli_prepare()`
+- Koneksi: `$koneksi`
+- Kueri: `$sqlUpdate`
+- Variabel statement: `$stmtUpdate`
+
+**Hasil pemeriksaan aktual:**
+Kueri UPDATE disiapkan dengan mysqli_prepare() dan hasilnya disimpan di $stmtUpdate.
+
+**Status:** Selesai
