@@ -53,3 +53,76 @@ Aplikasi P13 dapat diakses, daftar kontak tampil, formulir edit menampilkan data
 
 **Catatan kendala:**
 Tidak ada.
+
+## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
+
+**Lokasi direktori proyek:**
+`D:\laragon\www\pwd\2627o\ti1a\2611500015-PWD-TI1A-2627O`
+
+**Hasil pemeriksaan struktur direktori:**
+
+- `index.php`: Tersedia
+- `fungsi.php`: Tersedia
+- `koneksi.php`: Tersedia
+- `script.js`: Tersedia
+- `style.css`: Tersedia
+- `README.md`: Tersedia
+- `database p13.sql`: Tidak tersedia
+- Direktori `img/` dan berkas `foto-profil.jpg`: Tersedia
+
+**Hasil pemeriksaan layanan:**
+
+- Apache: Berjalan
+- MySQL: Berjalan
+
+**Alamat aplikasi P14:**
+`http:## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
+**Lokasi direktori proyek:**
+`D:\laragon\www\pwd\2627o\ti1a\2611500015-PWD-TI1A-2627O`
+
+**Hasil pemeriksaan struktur direktori:**
+
+- `index.php`: Tersedia
+- `fungsi.php`: Tersedia
+- `koneksi.php`: Tersedia
+- `script.js`: Tersedia
+- `style.css`: Tersedia
+- `README.md`: Tersedia
+- `database p13.sql`: Tidak tersedia
+- Direktori `img/` dan berkas `foto-profil.jpg`: Tersedia
+
+**Hasil pemeriksaan layanan:**
+
+- Apache: Berjalan
+- MySQL: Berjalan
+
+**Alamat aplikasi P14:**
+`http://localhost/pwd/2627o/ti1a/2611500015-PWD-TI1A-2627O/pertemuan-14/`
+
+**Hasil pengujian aplikasi:**
+
+- Halaman utama: Dapat diakses
+- Tampilan profil dan navigasi: Sesuai
+- Penyajian data kontak: Data berhasil ditampilkan
+
+**Catatan hasil pemeriksaan:**
+Struktur direktori P14 sudah disalin dari P13, Apache dan MySQL berjalan, serta aplikasi dapat diakses dan menampilkan data kontak.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:**
+Tidak ada.
+
+**Hasil pengujian aplikasi:**
+
+- Halaman utama: Dapat diakses
+- Tampilan profil dan navigasi: Sesuai
+- Penyajian data kontak: Data berhasil ditampilkan
+
+**Catatan hasil pemeriksaan:**
+Struktur direktori P14 sudah disalin dari P13, Apache dan MySQL berjalan, serta aplikasi dapat diakses dan menampilkan data kontak.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:**
+Tidak ada.
