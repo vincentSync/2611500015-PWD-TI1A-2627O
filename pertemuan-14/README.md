@@ -484,3 +484,16 @@ Cabang UPDATE menangani semua kondisi berhasil dan gagal, dan cabang CREATE teta
 
 **Catatan kendala:**
 Tidak ada.
+
+## H.1 Memahami Pola PRG
+
+- Metode pengiriman formulir: POST
+- Metode setelah redirect: GET
+- Fungsi redirect: `header()`
+- Penghentian pemrosesan: `exit`
+- Penyimpanan pesan sementara: Session
+
+**Hasil pemeriksaan aktual:**
+Data dikirim dengan POST, diproses sebelum HTML ditampilkan, lalu dialihkan ke halaman GET dengan header() dan exit.
+
+**Status:** Selesai
