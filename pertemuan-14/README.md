@@ -450,3 +450,17 @@ Kueri UPDATE disiapkan dengan mysqli_prepare() dan hasilnya disimpan di $stmtUpd
 Ada 9 placeholder, urutan variabelnya sesuai dengan kueri, dan tipe parameternya sesuai.
 
 **Status:** Selesai
+
+## G.5 Eksekusi Kueri UPDATE
+
+- Fungsi eksekusi: `mysqli_stmt_execute()`
+- Statement: `$stmtUpdate`
+- Pesan keberhasilan: `$_SESSION["status_validasi"]`
+- Pesan kegagalan: `$_SESSION["form_errors"]`
+- Pemertahanan nilai masukan: `$_SESSION["old_input"]`
+- Penutupan statement: `mysqli_stmt_close()`
+
+**Hasil pemeriksaan aktual:**
+Eksekusi dilakukan setelah parameter diikat, hasil berhasil dan gagal ditangani, lalu statement ditutup.
+
+**Status:** Selesai
