@@ -13,7 +13,7 @@
 ## Ruang Lingkup P14
 
 P14 melanjutkan aplikasi P13 dengan validasi dan penyimpanan perubahan data
-melalui UPDATE pada tabel `tbl_kontak_nim`.
+melalui UPDATE pada tabel `tbl_kontak_2611500015`.
 
 Cakupan:
 
@@ -57,28 +57,7 @@ Tidak ada.
 ## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
 
 **Lokasi direktori proyek:**
-`D:\laragon\www\pwd\2627o\ti1a\2611500015-PWD-TI1A-2627O`
-
-**Hasil pemeriksaan struktur direktori:**
-
-- `index.php`: Tersedia
-- `fungsi.php`: Tersedia
-- `koneksi.php`: Tersedia
-- `script.js`: Tersedia
-- `style.css`: Tersedia
-- `README.md`: Tersedia
-- `database p13.sql`: Tidak tersedia
-- Direktori `img/` dan berkas `foto-profil.jpg`: Tersedia
-
-**Hasil pemeriksaan layanan:**
-
-- Apache: Berjalan
-- MySQL: Berjalan
-
-**Alamat aplikasi P14:**
-`http:## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
-**Lokasi direktori proyek:**
-`D:\laragon\www\pwd\2627o\ti1a\2611500015-PWD-TI1A-2627O`
+`D:\laragon\www\pwd\2627o\ti1a\2611500015-PWD-TI1A-2627O\pertemuan-14\`
 
 **Hasil pemeriksaan struktur direktori:**
 
@@ -113,20 +92,6 @@ Struktur direktori P14 sudah disalin dari P13, Apache dan MySQL berjalan, serta 
 **Catatan kendala:**
 Tidak ada.
 
-**Hasil pengujian aplikasi:**
-
-- Halaman utama: Dapat diakses
-- Tampilan profil dan navigasi: Sesuai
-- Penyajian data kontak: Data berhasil ditampilkan
-
-**Catatan hasil pemeriksaan:**
-Struktur direktori P14 sudah disalin dari P13, Apache dan MySQL berjalan, serta aplikasi dapat diakses dan menampilkan data kontak.
-
-**Status pemeriksaan:** Berhasil
-
-**Catatan kendala:**
-Tidak ada.
-
 ## B.3 Pemeriksaan Basis Data dan Tabel Kontak
 
 - Nama basis data: `db_pwd_2611500015`
@@ -135,8 +100,9 @@ Tidak ada.
 - Tipe data `id`: `INT`
 - `AUTO_INCREMENT`: Ya
 - Jumlah record saat pemeriksaan: 6
-- Record yang tersedia untuk pengujian: 1, 2, 3 , 4 , 5 & 7
-  **Hasil pemeriksaan:**
+- Record yang tersedia untuk pengujian: 1, 2, 3, 4, 5, dan 7
+
+**Hasil pemeriksaan:**
 
 - Basis data tersedia: Ya
 - Tabel kontak tersedia: Ya
@@ -552,7 +518,7 @@ Saat UPDATE gagal, halaman kembali ke formulir edit record yang sama. Saat berha
 - Pengambilan `form_errors`: Sesuai
 - Pengambilan `status_validasi`: Sesuai
 - Pengambilan `old_input`: Sesuai
-- Pemeriksaan `hasOldInput`: Belum sesuai (ditambahkan pada tahap I.2)
+- Pemeriksaan `hasOldInput`: Sesuai (ditambahkan pada tahap I.2)
 - Pengambilan `blokir_form`: Sesuai
 - Penghapusan session setelah diambil: Sesuai
 
