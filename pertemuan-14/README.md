@@ -259,3 +259,19 @@ Tidak ada.
 Pemeriksaan metode POST sudah ada dan berada sebelum kode pengambilan data formulir.
 
 **Status:** Selesai
+
+## E.2 Pemeriksaan Aksi Formulir
+
+- Berkas: `index.php`
+- Variabel aksi: `$aksiForm`
+- Nilai yang diizinkan: `tambah` dan `update`
+- Pemeriksaan menggunakan: `in_array()`
+- Penanganan aksi tidak valid: Session, redirect, dan `exit`.
+
+**Hasil pemeriksaan aktual:**
+Kode pemeriksaan aksi berada di dalam blok POST sebelum pengambilan data, dan nilainya sesuai dengan input hidden pada formulir.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada.
