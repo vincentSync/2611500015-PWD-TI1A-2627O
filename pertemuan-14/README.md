@@ -126,3 +126,28 @@ Struktur direktori P14 sudah disalin dari P13, Apache dan MySQL berjalan, serta 
 
 **Catatan kendala:**
 Tidak ada.
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+
+- Nama basis data: `db_pwd_2611500015`
+- Nama tabel: `tbl_kontak_2611500015`
+- Atribut primary key: `id`
+- Tipe data `id`: `INT`
+- `AUTO_INCREMENT`: Ya
+- Jumlah record saat pemeriksaan: 6
+- Record yang tersedia untuk pengujian: 1, 2, 3 , 4 , 5 & 7
+  **Hasil pemeriksaan:**
+
+- Basis data tersedia: Ya
+- Tabel kontak tersedia: Ya
+- Struktur atribut sesuai: Ya
+- Primary key dan `AUTO_INCREMENT` sesuai: Ya
+- Record kontak tersedia: Ya
+
+**Catatan hasil pemeriksaan:**
+Basis data dan tabel kontak tersedia, struktur atribut sesuai dengan P13, `id` menjadi primary key dengan AUTO_INCREMENT, dan terdapat record untuk pengujian.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:**
+Tidak ada.
