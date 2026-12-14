@@ -412,3 +412,16 @@ Kueri SELECT memakai placeholder dan primary key diikat dengan tipe i.
 
 **Catatan kendala:**
 Tidak ada.
+
+## G.2 Penyusunan Kueri UPDATE
+
+- Nama tabel: `tbl_kontak_2611500015`
+- Variabel kueri: `$sqlUpdate`
+- Jumlah atribut yang diperbarui: 8
+- Kondisi record: `WHERE id = ?`
+- Penggabungan pilihan minat: `implode(", ", $minatValid)`
+
+**Hasil pemeriksaan aktual:**
+Kueri UPDATE memperbarui delapan kolom sesuai struktur tabel, dengan primary key sebagai kondisi.
+
+**Status:** Selesai
