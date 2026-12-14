@@ -437,3 +437,16 @@ Kueri UPDATE memperbarui delapan kolom sesuai struktur tabel, dengan primary key
 Kueri UPDATE disiapkan dengan mysqli_prepare() dan hasilnya disimpan di $stmtUpdate.
 
 **Status:** Selesai
+
+## G.4 Pengikatan Parameter UPDATE
+
+- Fungsi: `mysqli_stmt_bind_param()`
+- Statement: `$stmtUpdate`
+- String tipe: `ssisssssi`
+- Jumlah parameter: 9
+- Primary key: `$idUpdate`
+
+**Hasil pemeriksaan aktual:**
+Ada 9 placeholder, urutan variabelnya sesuai dengan kueri, dan tipe parameternya sesuai.
+
+**Status:** Selesai
