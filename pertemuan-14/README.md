@@ -464,3 +464,23 @@ Ada 9 placeholder, urutan variabelnya sesuai dengan kueri, dan tipe parameternya
 Eksekusi dilakukan setelah parameter diikat, hasil berhasil dan gagal ditangani, lalu statement ditutup.
 
 **Status:** Selesai
+
+## G.6 Penanganan Hasil dan Kegagalan UPDATE
+
+**Hasil pemeriksaan kode:**
+
+- Record tidak ditemukan atau tidak dapat diperiksa: Ditangani
+- Kueri UPDATE gagal disiapkan: Ditangani
+- Eksekusi UPDATE gagal: Ditangani
+- Eksekusi UPDATE berhasil: Ditangani
+- Nilai masukan dipertahankan ketika gagal: Ya
+- Statement ditutup: Ya
+- Kode CREATE P13 tetap dipertahankan: Ya
+
+**Catatan hasil pemeriksaan:**
+Cabang UPDATE menangani semua kondisi berhasil dan gagal, dan cabang CREATE tetap ada.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada.
