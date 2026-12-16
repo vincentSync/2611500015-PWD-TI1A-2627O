@@ -627,3 +627,26 @@ ID tidak valid menampilkan pesan kesalahan, dan ID yang tidak memiliki record me
 
 **Catatan kendala:**
 Tidak ada.
+
+## J.1 Memastikan Pemisahan Aksi Formulir
+
+**Hasil pemeriksaan formulir tambah:**
+
+- Nilai `aksi`: tambah
+- Primary key: Tidak dikirimkan
+
+**Hasil pemeriksaan formulir edit:**
+
+- Nilai `aksi`: update
+- Primary key: 1
+
+**Hasil pemeriksaan record tidak ditemukan:**
+
+- Aksi UPDATE: Tidak dikirimkan
+- Primary key UPDATE: Tidak dikirimkan
+
+**Catatan hasil pemeriksaan:**
+
+Pada mode tambah, formulir mengirimkan input tersembunyi `aksi` bernilai `tambah` tanpa `id`. Pada mode edit dengan record ID 1, formulir mengirimkan `aksi` bernilai `update` dan `id` bernilai 1. Pada mode edit dengan ID yang tidak ditemukan, kedua input tersembunyi tidak ditampilkan.
+
+**Status:** Selesai
