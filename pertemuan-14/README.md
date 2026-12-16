@@ -650,3 +650,27 @@ Tidak ada.
 Pada mode tambah, formulir mengirimkan input tersembunyi `aksi` bernilai `tambah` tanpa `id`. Pada mode edit dengan record ID 1, formulir mengirimkan `aksi` bernilai `update` dan `id` bernilai 1. Pada mode edit dengan ID yang tidak ditemukan, kedua input tersembunyi tidak ditampilkan.
 
 **Status:** Selesai
+
+## J.2 Memastikan Formulir Edit Berdasarkan Record
+
+**Hasil pemeriksaan record ditemukan:**
+
+- Data awal formulir: Ditampilkan
+- Tombol Simpan Perubahan: Ditampilkan
+- Tautan Batal: Ditampilkan
+
+**Hasil pemeriksaan record tidak ditemukan:**
+
+- Pesan data tidak ditemukan: Ditampilkan
+- Tombol pengiriman formulir: Tidak ditampilkan
+
+**Hasil pemeriksaan mode tambah:**
+
+- Tombol Kirim: Ditampilkan
+- Tombol Batal: Ditampilkan
+
+**Catatan hasil pengujian:**
+
+Pada record ID 1, formulir edit menampilkan data awal beserta tombol Simpan Perubahan dan tautan Batal. Tautan Batal mengarahkan ke `index.php#contact`. Pada ID 6 yang tidak memiliki record, pesan data tidak ditemukan ditampilkan dan tombol pengiriman tidak tersedia. Pada mode tambah, tombol Kirim dan Batal tetap tampil.
+
+**Status:** Selesai
