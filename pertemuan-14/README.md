@@ -688,3 +688,28 @@ Pada record ID 1, formulir edit menampilkan data awal beserta tombol Simpan Peru
 Kondisi `if (!$blokirForm)` ditambahkan sebelum elemen pembuka `<form>` dan `<?php endif; ?>` ditambahkan setelah `</form>`. Pada kondisi normal formulir ditampilkan. Ketika `$blokirForm` diatur `true` secara sementara, formulir tidak ditampilkan. Setelah baris sementara dihapus, formulir kembali ditampilkan.
 
 **Status:** Selesai
+
+## J.4 Memverifikasi Hasil UPDATE melalui READ
+
+**Data record yang diuji:**
+
+- ID record: 8
+- Nama sebelum UPDATE: jibran
+- Nama setelah UPDATE: Alberto
+
+**Hasil pengujian:**
+
+- Proses UPDATE: Berhasil
+- Pesan keberhasilan: Ditampilkan
+- Data terbaru pada READ: Ditampilkan
+- Kesesuaian data hasil READ: Sesuai
+
+**Catatan hasil pengujian:**
+
+Record ID 8 diubah melalui formulir edit dan dikirim dengan tombol Simpan Perubahan. Setelah redirect ke `index.php#contact`, pesan "Perubahan data berhasil disimpan." ditampilkan. Pada daftar data kontak, atribut nama, email, jenis pesan, dan pesan menampilkan nilai terbaru. Record lain tidak berubah dan data tetap tersedia setelah halaman dimuat ulang.
+
+**Status:** Berhasil
+
+**Catatan kendala:**
+
+Tidak ada.
