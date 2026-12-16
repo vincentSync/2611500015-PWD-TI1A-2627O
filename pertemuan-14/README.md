@@ -604,3 +604,26 @@ Semester diisi 0 sehingga validasi gagal. Setelah kembali ke formulir edit, semu
 
 **Catatan kendala:**
 Tidak ada.
+
+## I.5 Pengujian Primary Key dan Record Tidak Ditemukan
+
+**Hasil pengujian primary key tidak valid:**
+
+- ID yang diuji: abc
+- Pesan kesalahan: Ditampilkan
+- Formulir: Tidak diblokir (pemblokiran formulir diterapkan pada J.3)
+
+**Hasil pengujian record tidak ditemukan:**
+
+- ID yang diuji: 0
+- Pesan kesalahan: Ditampilkan
+- Formulir edit: Ditampilkan
+- Tombol Simpan Perubahan: Tidak ditampilkan
+
+**Catatan hasil pengujian:**
+ID tidak valid menampilkan pesan kesalahan, dan ID yang tidak memiliki record menampilkan pesan data tidak ditemukan tanpa tombol Simpan Perubahan.
+
+**Status pengujian:** Berhasil
+
+**Catatan kendala:**
+Tidak ada.
