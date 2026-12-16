@@ -576,3 +576,31 @@ Formulir edit memakai data database jika tidak ada masukan sebelumnya, dan memak
 
 **Catatan kendala:**
 Tidak ada.
+
+## I.4 Pengujian Pemertahanan Nilai Formulir
+
+**Data record yang diuji:**
+
+- ID record: 1
+- Nama: Vincent Surya Julianto
+
+**Hasil pengujian:**
+
+| Elemen formulir      | Hasil tampilan |
+| -------------------- | -------------- |
+| Nama                 | Sesuai         |
+| Email                | Sesuai         |
+| Semester             | Sesuai         |
+| Tanggal              | Sesuai         |
+| Radio jenis pesan    | Sesuai         |
+| Checkbox minat       | Sesuai         |
+| Select program studi | Sesuai         |
+| Pesan                | Sesuai         |
+
+**Catatan hasil pengujian:**
+Semester diisi 0 sehingga validasi gagal. Setelah kembali ke formulir edit, semua nilai yang dikirim sebelumnya tampil kembali.
+
+**Status pengujian:** Berhasil
+
+**Catatan kendala:**
+Tidak ada.
