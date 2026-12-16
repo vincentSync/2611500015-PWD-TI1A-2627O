@@ -674,3 +674,17 @@ Pada mode tambah, formulir mengirimkan input tersembunyi `aksi` bernilai `tambah
 Pada record ID 1, formulir edit menampilkan data awal beserta tombol Simpan Perubahan dan tautan Batal. Tautan Batal mengarahkan ke `index.php#contact`. Pada ID 6 yang tidak memiliki record, pesan data tidak ditemukan ditampilkan dan tombol pengiriman tidak tersedia. Pada mode tambah, tombol Kirim dan Batal tetap tampil.
 
 **Status:** Selesai
+
+## J.3 Menerapkan dan Menguji Kondisi Penampilan Formulir
+
+- Kondisi penampilan: `if (!$blokirForm)`
+- Pengujian kondisi normal: Formulir ditampilkan
+- Pengujian sementara `$blokirForm = true`: Formulir disembunyikan
+- Setelah perintah sementara dihapus: Formulir ditampilkan
+- Perintah pengujian sementara: Sudah dihapus
+
+**Catatan hasil pengujian:**
+
+Kondisi `if (!$blokirForm)` ditambahkan sebelum elemen pembuka `<form>` dan `<?php endif; ?>` ditambahkan setelah `</form>`. Pada kondisi normal formulir ditampilkan. Ketika `$blokirForm` diatur `true` secara sementara, formulir tidak ditampilkan. Setelah baris sementara dihapus, formulir kembali ditampilkan.
+
+**Status:** Selesai
