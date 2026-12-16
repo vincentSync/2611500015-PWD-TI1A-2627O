@@ -287,7 +287,7 @@ Tidak ada.
 - Penghapusan pilihan ganda: `array_unique()`
 
 **Hasil pemeriksaan aktual:**
-Data formulir diambil dari $\_POST, teks dirapikan dengan trim(), dan pilihan checkbox dibatasi serta tidak ganda.
+Data formulir diambil dari `$_POST`, teks dirapikan dengan trim(), dan pilihan checkbox dibatasi serta tidak ganda.
 
 **Status:** Selesai
 
@@ -337,7 +337,7 @@ Tidak ada.
 - Data yang disimpan: nama, email, semester, tanggal, jenis pesan, minat, program studi, dan pesan.
 
 **Hasil pemeriksaan aktual:**
-Larik $oldInput memuat delapan data formulir, dan nama setiap kunci sesuai dengan nama elemen formulir.
+Larik `$oldInput` memuat delapan data formulir, dan nama setiap kunci sesuai dengan nama elemen formulir.
 
 **Status:** Selesai
 
@@ -400,7 +400,7 @@ Kueri UPDATE memperbarui delapan kolom sesuai struktur tabel, dengan primary key
 - Variabel statement: `$stmtUpdate`
 
 **Hasil pemeriksaan aktual:**
-Kueri UPDATE disiapkan dengan mysqli_prepare() dan hasilnya disimpan di $stmtUpdate.
+Kueri UPDATE disiapkan dengan mysqli_prepare() dan hasilnya disimpan di `$stmtUpdate`.
 
 **Status:** Selesai
 
@@ -537,7 +537,7 @@ Tidak ada.
 - Eksekusi UPDATE gagal: Tersedia
 
 **Catatan hasil pemeriksaan:**
-$oldInput disimpan ke session pada semua kondisi gagal yang diperiksa.
+`$oldInput` disimpan ke session pada semua kondisi gagal yang diperiksa.
 
 **Status pemeriksaan:** Sesuai
 
@@ -554,7 +554,23 @@ Tidak ada.
 - Urutan penempatan kode: Sesuai
 
 **Catatan hasil pemeriksaan:**
-$oldInput dan $hasOldInput diambil dari session sebelum session old_input dihapus.
+`$oldInput` dan `$hasOldInput` diambil dari session sebelum session old_input dihapus.
+
+**Status pemeriksaan:** Sesuai
+
+**Catatan kendala:**
+Tidak ada.
+
+## I.3 Penentuan Sumber Nilai Formulir
+
+**Hasil pemeriksaan kode:**
+
+- `$nilaiForm` menggunakan `$dataEdit` ketika record ditemukan dan tidak terdapat old input: Sesuai
+- `$nilaiForm` menggunakan `$oldInput` ketika old input tersedia: Sesuai
+- `$minatForm` menggunakan sumber nilai yang sesuai: Sesuai
+
+**Catatan hasil pemeriksaan:**
+Formulir edit memakai data database jika tidak ada masukan sebelumnya, dan memakai masukan terakhir pengguna jika ada.
 
 **Status pemeriksaan:** Sesuai
 
