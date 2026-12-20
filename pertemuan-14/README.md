@@ -178,7 +178,7 @@ Atribut pencegah pengiriman sudah dihapus dari elemen formulir, dan halaman teta
 **Hasil pemeriksaan formulir edit:**
 
 - Nilai `aksi`: update
-- Nilai `id`: [ID]
+- Nilai `id`: 8
 
 **Hasil pemeriksaan formulir tambah:**
 
@@ -615,7 +615,7 @@ Tidak ada.
 
 **Hasil pengujian record tidak ditemukan:**
 
-- ID yang diuji: 0
+- ID yang diuji: 9999
 - Pesan kesalahan: Ditampilkan
 - Formulir edit: Ditampilkan
 - Tombol Simpan Perubahan: Tidak ditampilkan
