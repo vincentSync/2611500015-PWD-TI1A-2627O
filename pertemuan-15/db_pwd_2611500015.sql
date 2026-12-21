@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 20, 2026 at 04:31 PM
+-- Generation Time: Dec 21, 2026 at 02:37 AM
 -- Server version: 8.4.3
 -- PHP Version: 8.3.33
 
@@ -46,11 +46,10 @@ CREATE TABLE `tbl_kontak_2611500015` (
 INSERT INTO `tbl_kontak_2611500015` (`id`, `nama`, `email`, `semester`, `tanggal`, `jenis_pesan`, `minat`, `prodi`, `pesan`) VALUES
 (1, 'Vincent Surya Julianto', '2611500015@mahasiswa.atmaluhur.ac.id', 1, '2026-11-22', 'saran', 'HTML, CSS', 'TI', 'jangan lupa tiduk'),
 (2, 'Andi', 'andi@example.com', 2, '2026-11-15', 'pertanyaan', 'HTML, CSS', 'TI', 'Saya ingin belajar pemrograman web.'),
-(3, 'Vincent Surya Julianto', '2611500015@mahasiswa.atmaluhur.ac.id', 2, '2026-12-06', 'saran', 'HTML, CSS', 'TI', 'Tes penyimpanan data P12.'),
+(3, 'Julian', '2611500015@mahasiswa.atmaluhur.ac.id', 2, '2026-12-06', 'saran', 'HTML, CSS', 'TI', 'kapan libur'),
 (4, 'Jamal', 'Jamal@gmail.com', 2, '2026-12-06', 'pertanyaan', 'HTML, CSS', 'SI', 'tes tes'),
 (5, 'Jamal', 'Jamal@gmail.com', 2, '2026-12-06', 'pertanyaan', 'HTML', 'SI', 'tes tes'),
-(7, 'Abcde', 'ada@mahasiswa.atmaluhur.ac.id', 1, '2026-12-14', 'saran', 'HTML, CSS', 'TI', 'wow'),
-(8, 'Alberto', 'Albert@gmail.com', 7, '2026-12-17', 'saran', 'CSS', 'SI', 'Selesai sudah');
+(7, 'Abcde', 'ada@mahasiswa.atmaluhur.ac.id', 1, '2026-12-14', 'saran', 'HTML, CSS', 'TI', 'wow');
 
 --
 -- Indexes for dumped tables
