@@ -1,5 +1,3 @@
-# pertemuan-15
-
 # PWD – Pertemuan 15 (DELETE melalui POST dan Integrasi CRUD)
 
 ## Identitas Pengembangan
@@ -37,3 +35,19 @@ tabel tidak termasuk dalam pembahasan P15.
 - Fokus pengembangan: Penghapusan data melalui POST dan integrasi CRUD pada satu tabel.
 - Status: Ruang lingkup pengembangan telah dipahami.
 - Perubahan kode: Belum dilakukan pada tahap ini.
+
+## B.1 Pemeriksaan Artefak P14
+
+- Direktori sumber: `pertemuan-14/`
+- Status aplikasi: Dapat dijalankan
+- Fitur READ: Data berhasil ditampilkan
+- Fitur CREATE: Berhasil
+- Fitur UPDATE: Berhasil
+- Fitur DELETE: Belum tersedia pada baseline P14.
+
+**Catatan hasil pemeriksaan:**
+Aplikasi P14 dapat diakses melalui localhost dengan Apache dan MySQL aktif di Laragon. Tampilan profil, navigasi, formulir Kontak, dan daftar data kontak sesuai. Data kontak ditampilkan melalui operasi READ. Formulir tambah berhasil menyimpan data baru (CREATE). Tautan Edit menampilkan formulir dengan data sesuai record yang dipilih, dan penyimpanan perubahan melalui formulir edit berhasil (UPDATE). Operasi DELETE tidak diuji karena belum tersedia pada baseline P14.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:** Tidak ada.
