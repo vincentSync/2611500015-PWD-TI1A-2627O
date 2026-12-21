@@ -51,3 +51,40 @@ Aplikasi P14 dapat diakses melalui localhost dengan Apache dan MySQL aktif di La
 **Status pemeriksaan:** Berhasil
 
 **Catatan kendala:** Tidak ada.
+
+## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
+
+**Lokasi direktori proyek:**
+`D:\laragon\www\pwd\2627o\ti1a\2611500015-PWD-TI1A-2627O\pertemuan-15\`
+
+**Hasil pemeriksaan struktur direktori:**
+
+- `index.php`: Tersedia
+- `fungsi.php`: Tersedia
+- `koneksi.php`: Tersedia
+- `script.js`: Tersedia
+- `style.css`: Tersedia
+- `README.md`: Tersedia
+- `db_pwd_2611500015.sql`: Tidak tersedia
+- Direktori `img/` dan berkas `foto-profil.jpg`: Tersedia
+
+**Hasil pemeriksaan layanan:**
+
+- Apache: Berjalan
+- MySQL: Berjalan
+
+**Alamat aplikasi P15:**
+`http://localhost/pwd/2627o/ti1a/2611500015-PWD-TI1A-2627O/pertemuan-15/`
+
+**Hasil pengujian aplikasi:**
+
+- Halaman utama: Dapat diakses
+- Tampilan profil dan navigasi: Sesuai
+- Penyajian data kontak: Data berhasil ditampilkan
+
+**Catatan hasil pemeriksaan:**
+Struktur direktori P15 sudah disalin dari P14 (tanpa README.md dan berkas SQL) dan sesuai dengan susunan yang ditentukan. Apache dan MySQL berjalan, aplikasi dapat diakses melalui peramban, serta halaman utama, profil, navigasi, dan data kontak tampil dengan benar.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:** Tidak ada.
