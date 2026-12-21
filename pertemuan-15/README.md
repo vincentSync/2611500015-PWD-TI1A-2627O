@@ -88,3 +88,28 @@ Struktur direktori P15 sudah disalin dari P14 (tanpa README.md dan berkas SQL) d
 **Status pemeriksaan:** Berhasil
 
 **Catatan kendala:** Tidak ada.
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+
+- Nama basis data: `db_pwd_2611500015`
+- Nama tabel: `tbl_kontak_2611500015`
+- Atribut primary key: `id`
+- Tipe data `id`: `INT`
+- `AUTO_INCREMENT`: Ya
+- Jumlah record saat pemeriksaan: 7
+- Record yang tersedia untuk pengujian: 1, 2, 3, 4, 5, 7, dan 8
+
+**Hasil pemeriksaan:**
+
+- Basis data tersedia: Ya
+- Tabel kontak tersedia: Ya
+- Struktur atribut sesuai: Ya
+- Primary key dan `AUTO_INCREMENT` sesuai: Ya
+- Record kontak tersedia: Ya
+
+**Catatan hasil pemeriksaan:**
+Basis data `db_pwd_2611500015` dan tabel `tbl_kontak_2611500015` tersedia di phpMyAdmin. Atribut `id` bertipe INT, ditetapkan sebagai PRIMARY KEY, dan menggunakan AUTO_INCREMENT. Atribut nama, email, semester, tanggal, jenis_pesan, minat, prodi, dan pesan sesuai dengan struktur tabel praktikum sebelumnya. Terdapat record kontak yang dapat digunakan sebagai data uji DELETE.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:** Tidak ada.
