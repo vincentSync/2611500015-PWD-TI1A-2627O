@@ -170,3 +170,12 @@ Basis data `db_pwd_2611500015` dan tabel `tbl_kontak_2611500015` tersedia di php
 - Pengujian penghapusan dan pesan flash: Berhasil.
 - Pemeriksaan data setelah halaman dimuat ulang: Berhasil.
 - Status: Selesai.
+
+### H. Persiapan UAS
+
+- Ruang lingkup: Pengembangan aplikasi CRUD satu tabel.
+- Materi: HTML, CSS, PHP, MySQLi, validasi, session, PRG, dan Git/GitHub.
+- Durasi UAS: 100 menit.
+- Lingkungan pengerjaan: Laragon dan localhost.
+- Pengumpulan: Repositori GitHub dan LMS.
+- Status: Persiapan teknis dan materi telah diperiksa.
